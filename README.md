@@ -1,8 +1,7 @@
 # Central-Library
 [README.md](https://github.com/user-attachments/files/36226764/README.md)
 # Library Management System (LMS)
-**Course:** MCA17400 — Problem Solving Using Python  
-**Project-Based Learning (PBL) Report & Technical Documentation**  
+Problem Solving Using Python    
 **Development Tool:** Visual Studio Code (VS Code) | **Language:** Python 3.x  
 
 ---
